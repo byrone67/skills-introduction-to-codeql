@@ -13,7 +13,7 @@ def index():
 
     if name:
         cursor.execute(
-            "SELECT * FROM books WHERE name LIKE %s", name
+         https://4d9506f4.isolation.zscaler.com/profile/656181cf-ed6d-4669-ade7-2dd34d92afe9/zia-session/?controls_id=8e184ccf-9fbd-4786-b7f8-fbeb5177c673&tenant=7702f5fa2f72&region=was&user=f26483667cf185dd37ac2f731299d8f92fef391eae398e77437b7e44e8cd96a4&original_url=https%3A%2F%2Fgithub.com%2Fbyrone67%2Fskills-introduction-to-codeql%2Fissues%2F1&key=sh-1&hmac=7c4e79cf06922f3ae89e6444b6a5e0cdb934a708fc8bc76ad37a11607dd0c8cf
         )
         books = [Book(*row) for row in cursor]
 
